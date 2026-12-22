@@ -1,4 +1,4 @@
 interface:
   display_name: "Karen · Project Scout"
-  short_description: "Passende Skills, Bibliotheken und Designvorlagen finden"
-  default_prompt: "Nutze $karen, um dieses Projekt zu untersuchen und passende Helfer je Bereich zu finden."
+  short_description: "Passende Repos, Komponenten, Design-Referenzen, Skills & MCPs finden"
+  default_prompt: "Nutze $karen, um dieses Projekt zu analysieren und passgenaue Repos, Design-/Interaktions-Referenzen, Skills und MCPs je Bereich zu finden."
